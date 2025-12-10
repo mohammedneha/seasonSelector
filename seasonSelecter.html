@@ -1,0 +1,29 @@
+
+<html>
+  <head>
+    <title>seasonSelector</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="seasonSelector.css" rel="stylesheet">
+  </head>
+  <body>
+    <div class='seasons'>
+      <img
+        src="https://d2clawv67efefq.cloudfront.net/ccbp-dynamic-webapps/seasons-switcher-four-seasons-xs-img.png"
+        class="season-image d-inline d-md-none" id='seasonXs'
+      />
+      <img
+        src="https://d2clawv67efefq.cloudfront.net/ccbp-dynamic-webapps/seasons-switcher-four-seasons-md-img.png"
+        class="season-image d-none d-md-inline" id='seasonMd'
+      />
+      <div class="d-flex flex-row justify-content-center mt-4">
+        <button class="button spring-button" id="springBtn" onclick='clickSpring()'>Spring</button>
+        <button class="button summer-button" id="summerBtn" onclick='clickSummer()'>Summer</button>
+        <button class="button autumn-button" id="autumnBtn" onclick='clickAutumn()'>Autumn</button>
+        <button class="button winter-button" id="winterBtn" onclick='clickWinter()'>Winter</button>
+      </div>
+    </div>
+    <script src="seasonSelector.js"></scrip>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
